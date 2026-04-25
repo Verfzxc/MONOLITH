@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MONOLITH — Умный городской рюкзак нового поколения. Защита от кражи, USB-зарядка, водонепроницаемость и стильный дизайн для учёбы, работы и путешествий.">
+    <meta name="keywords" content="умный рюкзак, городской рюкзак, рюкзак с USB, антивор рюкзак, водонепроницаемый рюкзак">
+    <title>MONOLITH — Умный городской рюкзак</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23131313'/><polygon points='16,5 27,16 16,27 5,16' fill='%230077f9' opacity='0.25'/><polygon points='16,8 24,16 16,24 8,16' fill='%230077f9'/><polygon points='16,12 20,16 16,20 12,16' fill='%23adc6ff'/></svg>" type="image/svg+xml">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!-- NAVIGATION                                 -->
+    <!-- ══════════════════════════════════════════ -->
+    <nav id="main-nav" class="nav">
+        <div class="nav__inner">
+            <a href="#" class="nav__logo" id="nav-logo">
+                <span class="nav__logo-icon">◆</span>
+                <span class="nav__logo-text">MONOLITH</span>
+            </a>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#features" class="nav__link">Особенности</a></li>
+                <li><a href="#scenarios" class="nav__link">Сценарии</a></li>
+                <li><a href="#advantages" class="nav__link">Преимущества</a></li>
+                <li><a href="#customize" class="nav__link">Кастомизация</a></li>
+            </ul>
+            <a href="#buy" class="nav__cta" id="nav-cta">Купить</a>
+            <button class="nav__burger" id="nav-burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-menu__links">
+            <li><a href="#features" class="mobile-menu__link">Особенности</a></li>
+            <li><a href="#scenarios" class="mobile-menu__link">Сценарии</a></li>
+            <li><a href="#advantages" class="mobile-menu__link">Преимущества</a></li>
+            <li><a href="#customize" class="mobile-menu__link">Кастомизация</a></li>
+            <li><a href="#buy" class="mobile-menu__link mobile-menu__link--cta">Купить</a></li>
+        </ul>
+    </div>
+
+    <main>
+    <!-- ══════════════════════════════════════════ -->
+    <!-- HERO SECTION                               -->
+    <!-- ══════════════════════════════════════════ -->
+    <section id="hero" class="hero">
+        <div class="hero__bg-layer" id="hero-bg"></div>
+        <div class="hero__glow" id="hero-glow"></div>
+
+        <div class="hero__content">
+            <div class="hero__text">
+                <span class="hero__label" id="hero-label">URBAN TECH GEAR</span>
+                <h1 class="hero__title" id="hero-title">
+                    <span class="hero__title-line">Умный</span>
+                    <span class="hero__title-line hero__title-line--accent">Городской</span>
+                    <span class="hero__title-line">Рюкзак</span>
+                </h1>
+                <p class="hero__description" id="hero-description">
+                    Инженерное совершенство для тех, кто движется вперёд. 
+                    Защита, технологии и стиль в каждой детали.
+                </p>
+
+            </div>
+
+            <div class="hero__product" id="hero-product">
+                <div class="hero__product-wrapper" id="hero-product-wrapper">
+                    <img 
+                        src="assets/images/backpack-black.png" 
+                        alt="MONOLITH — умный городской рюкзак" 
+                        class="hero__product-img" 
+                        id="hero-product-img"
+                        draggable="false"
+                    >
+                </div>
+                <div class="hero__product-shadow" id="hero-product-shadow"></div>
+            </div>
+        </div>
+
+        <div class="hero__scroll-hint" id="hero-scroll-hint">
+            <span class="hero__scroll-text">Прокрутите вниз</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!-- FEATURES / HOTSPOTS SECTION                -->
+    <!-- ══════════════════════════════════════════ -->
+    <section id="features" class="features">
+        <div class="features__container">
+            <div class="features__header">
+                <span class="section-label">ИНТЕРАКТИВНЫЙ ОБЗОР</span>
+                <h2 class="section-title">Каждая деталь<br><span class="text-accent">продумана</span></h2>
+                <p class="section-subtitle">Нажмите на точки, чтобы узнать больше о функциях рюкзака</p>
+            </div>
+
+            <div class="features__interactive">
+                <div class="features__backpack-wrapper" id="features-backpack">
+
+                    <img 
+                        src="assets/images/backpack-black.png" 
+                        alt="Рюкзак с интерактивными точками" 
+                        class="features__backpack-img" 
+                        id="features-backpack-img"
+                        draggable="false"
+                    >
+
+                    <!-- Hotspot: USB -->
+                    <button class="hotspot" id="hotspot-usb" data-hotspot="usb"
+                            data-image="assets/images/backpack_left.png"
+                            style="top: 38%; left: 72%;" aria-label="USB-порт">
+                        <span class="hotspot__dot"></span>
+                        <span class="hotspot__pulse"></span>
+                    </button>
+
+                    <!-- Hotspot: Anti-theft -->
+                    <button class="hotspot" id="hotspot-antitheft" data-hotspot="antitheft"
+                            data-image="assets/images/backpack_back.png"
+                            style="top: 60%; left: 28%;" aria-label="Защита от кражи">
+                        <span class="hotspot__dot"></span>
+                        <span class="hotspot__pulse"></span>
+                    </button>
+
+                    <!-- Hotspot: Hidden pocket -->
+                    <button class="hotspot" id="hotspot-pocket" data-hotspot="pocket"
+                            data-image="assets/images/backpack_right.png"
+                            style="top: 25%; left: 35%;" aria-label="Скрытый карман">
+                        <span class="hotspot__dot"></span>
+                        <span class="hotspot__pulse"></span>
+                    </button>
+
+                    <!-- Hotspot: Waterproof -->
+                    <button class="hotspot" id="hotspot-waterproof" data-hotspot="waterproof"
+                            data-image="assets/images/backpack_front.png"
+                            style="top: 75%; left: 58%;" aria-label="Водонепроницаемость">
+                        <span class="hotspot__dot"></span>
+                        <span class="hotspot__pulse"></span>
+                    </button>
+                </div>
+
+                <!-- Feature Cards -->
+                <div class="features__cards" id="features-cards">
+                    <div class="feature-card" id="card-usb" data-card="usb">
+                        <h3 class="feature-card__title">USB-порт для зарядки</h3>
+                        <p class="feature-card__text">Встроенный USB-порт позволяет заряжать устройства прямо на ходу. Подключите внешний аккумулятор внутри рюкзака и заряжайте телефон через внешний порт.</p>
+                        <div class="feature-card__specs">
+                            <span class="feature-card__spec">USB-C 3.0</span>
+                            <span class="feature-card__spec">18W Fast Charge</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-card" id="card-antitheft" data-card="antitheft">
+                        <h3 class="feature-card__title">Защита от кражи</h3>
+                        <p class="feature-card__text">Скрытые молнии, расположенные со стороны спины, делают рюкзак практически неуязвимым для карманников. Специальная RFID-защита для ваших карт и документов.</p>
+                        <div class="feature-card__specs">
+                            <span class="feature-card__spec">RFID-блокировка</span>
+                            <span class="feature-card__spec">Скрытые молнии</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-card" id="card-pocket" data-card="pocket">
+                        <h3 class="feature-card__title">Скрытый карман</h3>
+                        <p class="feature-card__text">Потайной карман на спинке рюкзака для паспорта, денег и ценных вещей. Доступен только когда рюкзак снят — максимальная безопасность в толпе.</p>
+                        <div class="feature-card__specs">
+                            <span class="feature-card__spec">Быстрый доступ</span>
+                            <span class="feature-card__spec">Мягкая подкладка</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-card" id="card-waterproof" data-card="waterproof">
+                        <h3 class="feature-card__title">Водонепроницаемость</h3>
+                        <p class="feature-card__text">Корпус из ткани Oxford 900D с водоотталкивающим покрытием. Дождь, снег или случайный кофе — ваши вещи останутся в безопасности.</p>
+                        <div class="feature-card__specs">
+                            <span class="feature-card__spec">Oxford 900D</span>
+                            <span class="feature-card__spec">IPX4</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!-- SCENARIOS SECTION                          -->
+    <!-- ══════════════════════════════════════════ -->
+    <section id="scenarios" class="scenarios">
+        <div class="scenarios__container">
+            <div class="scenarios__header">
+                <span class="section-label">АДАПТИРУЕТСЯ ПОД ВАС</span>
+                <h2 class="section-title">Один рюкзак —<br><span class="text-accent">три сценария</span></h2>
+            </div>
+
+            <div class="scenarios__tabs" id="scenarios-tabs">
+                <button class="scenarios__tab scenarios__tab--active" data-scenario="study" id="tab-study">
+                    <svg class="scenarios__tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2zM22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>
+                    </svg>
+                    <span>Учёба</span>
+                </button>
+                <button class="scenarios__tab" data-scenario="work" id="tab-work">
+                    <svg class="scenarios__tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/>
+                    </svg>
+                    <span>Работа</span>
+                </button>
+                <button class="scenarios__tab" data-scenario="travel" id="tab-travel">
+                    <svg class="scenarios__tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+                    </svg>
+                    <span>Путешествия</span>
+                </button>
+            </div>
+
+            <div class="scenarios__content">
+                <div class="scenarios__visual" id="scenarios-visual">
+                    <img src="assets/images/backpack-study.png" alt="Сценарий использования" class="scenarios__img" id="scenarios-img">
+                </div>
+
+                <div class="scenarios__info" id="scenarios-info">
+                    <!-- Study -->
+                    <div class="scenario-detail scenario-detail--active" id="detail-study" data-detail="study">
+                        <h3 class="scenario-detail__title">Идеальный спутник для учёбы</h3>
+                        <p class="scenario-detail__text">Специальное отделение для ноутбука до 16", органайзер для канцелярии, карман для бутылки и мягкая спинка для комфорта в течение всего дня.</p>
+                        <ul class="scenario-detail__list">
+                            <li>Отделение для ноутбука 16"</li>
+                            <li>Органайзер для канцелярии</li>
+                            <li>Карман для бутылки воды</li>
+                            <li>Мягкая ортопедическая спинка</li>
+                        </ul>
+                    </div>
+
+                    <!-- Work -->
+                    <div class="scenario-detail" id="detail-work" data-detail="work">
+                        <h3 class="scenario-detail__title">Профессиональный стиль</h3>
+                        <p class="scenario-detail__text">Рюкзак, который выглядит уместно в офисе. Отделение для документов A4, быстрый доступ к визиткам и отсек для планшета.</p>
+                        <ul class="scenario-detail__list">
+                            <li>Отсек для документов A4</li>
+                            <li>Карман для планшета и ноутбука</li>
+                            <li>Быстрый доступ к визиткам</li>
+                            <li>USB-зарядка для устройств</li>
+                        </ul>
+                    </div>
+
+                    <!-- Travel -->
+                    <div class="scenario-detail" id="detail-travel" data-detail="travel">
+                        <h3 class="scenario-detail__title">Покоряйте мир налегке</h3>
+                        <p class="scenario-detail__text">Увеличиваемый объём, RFID-защита для паспорта, скрытый карман для наличных и встроенный дождевик.</p>
+                        <ul class="scenario-detail__list">
+                            <li>Расширяемый объём до 30 литров</li>
+                            <li>RFID-защита для документов</li>
+                            <li>Встроенный дождевик</li>
+                            <li>Крепление для чемодана</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!-- ADVANTAGES SECTION                         -->
+    <!-- ══════════════════════════════════════════ -->
+    <section id="advantages" class="advantages">
+        <div class="advantages__container">
+            <div class="advantages__header">
+                <span class="section-label">ПОЧЕМУ MONOLITH</span>
+                <h2 class="section-title">Преимущества,<br><span class="text-accent">которые чувствуешь</span></h2>
+            </div>
+
+            <div class="advantages__grid" id="advantages-grid">
+                <div class="advantage-card" id="advantage-1">
+                    <div class="advantage-card__number">01</div>
+                    <div class="advantage-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-card__title">Максимальная защита</h3>
+                    <p class="advantage-card__text">Скрытые молнии, RFID-блокировка и система «антивор» — ваши вещи под надёжной защитой 24/7.</p>
+                </div>
+
+                <div class="advantage-card" id="advantage-2">
+                    <div class="advantage-card__number">02</div>
+                    <div class="advantage-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-card__title">Всегда на связи</h3>
+                    <p class="advantage-card__text">Встроенный USB-C порт с поддержкой быстрой зарядки 18W. Телефон заряжается прямо на ходу.</p>
+                </div>
+
+                <div class="advantage-card" id="advantage-3">
+                    <div class="advantage-card__number">03</div>
+                    <div class="advantage-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-card__title">Не боится воды</h3>
+                    <p class="advantage-card__text">Ткань Oxford 900D с водоотталкивающим покрытием IPX4. Дождь и снег — не проблема.</p>
+                </div>
+
+                <div class="advantage-card" id="advantage-4">
+                    <div class="advantage-card__number">04</div>
+                    <div class="advantage-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-card__title">Забота о спине</h3>
+                    <p class="advantage-card__text">Эргономичная ортопедическая спинка с воздухопроводящими каналами. Комфорт даже при полной загрузке.</p>
+                </div>
+
+                <div class="advantage-card" id="advantage-5">
+                    <div class="advantage-card__number">05</div>
+                    <div class="advantage-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-card__title">Лёгкий как перо</h3>
+                    <p class="advantage-card__text">Всего 780 грамм при объёме 25 литров. Продуманная конструкция не добавляет лишнего веса.</p>
+                </div>
+
+                <div class="advantage-card" id="advantage-6">
+                    <div class="advantage-card__number">06</div>
+                    <div class="advantage-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-card__title">Гарантия 5 лет</h3>
+                    <p class="advantage-card__text">Мы уверены в качестве. Расширенная гарантия на молнии, швы и все элементы конструкции.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!-- CUSTOMIZATION SECTION                      -->
+    <!-- ══════════════════════════════════════════ -->
+    <section id="customize" class="customize">
+        <div class="customize__container">
+            <div class="customize__header">
+                <span class="section-label">ВАША ВЕРСИЯ</span>
+                <h2 class="section-title">Выберите<br><span class="text-accent">свой стиль</span></h2>
+                <p class="section-subtitle">4 цвета, чтобы подчеркнуть вашу индивидуальность</p>
+            </div>
+
+            <div class="customize__content">
+                <div class="customize__preview" id="customize-preview">
+                    <img 
+                        src="assets/images/backpack-black.png" 
+                        alt="Рюкзак — выбранный цвет" 
+                        class="customize__img" 
+                        id="customize-img"
+                        draggable="false"
+                    >
+                </div>
+
+                <div class="customize__options">
+                    <div class="customize__colors" id="customize-colors">
+                        <button class="color-swatch color-swatch--active" data-color="black" id="swatch-black" aria-label="Чёрный">
+                            <span class="color-swatch__circle" style="background: #1a1a1a;"></span>
+                            <span class="color-swatch__name">Obsidian</span>
+                        </button>
+                        <button class="color-swatch" data-color="navy" id="swatch-navy" aria-label="Тёмно-синий">
+                            <span class="color-swatch__circle" style="background: #1e3a5f;"></span>
+                            <span class="color-swatch__name">Deep Navy</span>
+                        </button>
+                        <button class="color-swatch" data-color="olive" id="swatch-olive" aria-label="Оливковый">
+                            <span class="color-swatch__circle" style="background: #4a5d23;"></span>
+                            <span class="color-swatch__name">Military</span>
+                        </button>
+                        <button class="color-swatch" data-color="burgundy" id="swatch-burgundy" aria-label="Бордо">
+                            <span class="color-swatch__circle" style="background: #6b1d2a;"></span>
+                            <span class="color-swatch__name">Burgundy</span>
+                        </button>
+                    </div>
+
+                    <div class="customize__specs">
+                        <div class="customize__spec">
+                            <span class="customize__spec-label">Материал</span>
+                            <span class="customize__spec-value">Oxford 900D</span>
+                        </div>
+                        <div class="customize__spec">
+                            <span class="customize__spec-label">Объём</span>
+                            <span class="customize__spec-value">25 — 30 л</span>
+                        </div>
+                        <div class="customize__spec">
+                            <span class="customize__spec-label">Вес</span>
+                            <span class="customize__spec-value">780 г</span>
+                        </div>
+                        <div class="customize__spec">
+                            <span class="customize__spec-label">Ноутбук</span>
+                            <span class="customize__spec-value">до 16"</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!-- CTA / BUY SECTION                          -->
+    <!-- ══════════════════════════════════════════ -->
+    <section id="buy" class="cta">
+        <div class="cta__container">
+            <div class="cta__glow"></div>
+            <div class="cta__content">
+                <span class="section-label">ГОТОВЫ?</span>
+                <h2 class="cta__title">Начните движение<br><span class="text-accent">с MONOLITH</span></h2>
+                <p class="cta__text">Бесплатная доставка по России. 30 дней на возврат. Гарантия 5 лет.</p>
+
+                <div class="cta__pricing">
+                    <div class="cta__price-block">
+                        <span class="cta__price-old">₽16 990</span>
+                        <span class="cta__price">₽12 990</span>
+                        <span class="cta__price-badge">−24%</span>
+                    </div>
+                    <button class="btn btn--primary btn--lg" id="cta-buy-btn">
+                        <span>Добавить в корзину</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="cta__guarantees">
+                    <div class="cta__guarantee">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                            <path d="M5 13l4 4L19 7"/>
+                        </svg>
+                        <span>Бесплатная доставка</span>
+                    </div>
+                    <div class="cta__guarantee">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                            <path d="M5 13l4 4L19 7"/>
+                        </svg>
+                        <span>30 дней возврат</span>
+                    </div>
+                    <div class="cta__guarantee">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                            <path d="M5 13l4 4L19 7"/>
+                        </svg>
+                        <span>Гарантия 5 лет</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!-- FOOTER                                     -->
+    <!-- ══════════════════════════════════════════ -->
+    <footer class="footer" id="footer">
+        <div class="footer__container">
+
+            <!-- Logo + tagline -->
+            <div class="footer__brand">
+                <div class="footer__logo">
+                    <span class="nav__logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 6 L26 12 L26 22 L16 28 L6 22 L6 12 Z" fill="#0077f9" opacity="0.8"/>
+                            <path d="M16 6 L26 12 L16 18 L6 12 Z" fill="#adc6ff"/>
+                            <path d="M16 18 L26 12 L26 22 L16 28 Z" fill="#0070e0"/>
+                        </svg>
+                    </span>
+                    <span class="nav__logo-text">MONOLITH</span>
+                </div>
+                <p class="footer__tagline">Умный городской рюкзак нового поколения</p>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="footer__nav" aria-label="Footer navigation">
+                <a href="#features" class="footer__nav-link">Особенности</a>
+                <a href="#scenarios" class="footer__nav-link">Сценарии</a>
+                <a href="#advantages" class="footer__nav-link">Преимущества</a>
+                <a href="#customize" class="footer__nav-link">Кастомизация</a>
+                <a href="#buy" class="footer__nav-link footer__nav-link--cta">Купить</a>
+            </nav>
+
+            <!-- Divider -->
+            <div class="footer__divider"></div>
+
+            <!-- Copyright -->
+            <div class="footer__bottom">
+                <p class="footer__copy">
+                    &copy;&nbsp;<span id="footer-year"></span>&nbsp;MONOLITH. Все права защищены.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Toast notification for buy action -->
+    <div class="toast" id="toast">
+        <div class="toast__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                <path d="M5 13l4 4L19 7"/>
+            </svg>
+        </div>
+        <div class="toast__text">
+            <strong>Отлично!</strong>
+            <span>Рюкзак добавлен в корзину</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/animations.js" defer></script>
+    <script src="js/hero.js" defer></script>
+    <script src="js/hotspots.js" defer></script>
+    <script src="js/scenarios.js" defer></script>
+    <script src="js/customization.js" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

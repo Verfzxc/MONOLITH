@@ -1,0 +1,220 @@
+/* ══════════════════════════════════════════════════
+   MONOLITH — Animations Stylesheet
+   GSAP-enhanced + CSS keyframes
+   ══════════════════════════════════════════════════ */
+
+/* ─── General reveal classes (set by GSAP) ─── */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.reveal--visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ─── Hotspot pulse variations ─── */
+.hotspot__pulse--delayed {
+    animation-delay: 0.8s;
+}
+
+/* ─── Card entrance stagger (fallback if GSAP is unavailable) ─── */
+@keyframes cardSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ─── Hero floating effect ─── */
+@keyframes heroFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.hero__product-wrapper--float {
+    animation: heroFloat 6s ease-in-out infinite;
+}
+
+/* ─── Glow pulse ─── */
+@keyframes glowPulse {
+    0%, 100% {
+        opacity: 0.6;
+        transform: translate(0, -50%) scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: translate(0, -50%) scale(1.1);
+    }
+}
+
+.hero__glow {
+    animation: glowPulse 8s ease-in-out infinite;
+}
+
+/* ─── Scroll indicator bounce ─── */
+@keyframes scrollBounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    40% {
+        transform: translateX(-50%) translateY(-6px);
+    }
+    60% {
+        transform: translateX(-50%) translateY(-3px);
+    }
+}
+
+/* ─── Feature card transition ─── */
+.feature-card {
+    transition: 
+        opacity var(--duration-normal) var(--ease-out),
+        transform var(--duration-normal) var(--ease-out),
+        background-color var(--duration-normal) var(--ease-out),
+        border-color var(--duration-normal) var(--ease-out),
+        box-shadow var(--duration-slow) var(--ease-out);
+}
+
+/* ─── Scenario detail transition class ─── */
+.scenario-detail {
+    transition: opacity var(--duration-normal) var(--ease-out);
+}
+
+.scenario-detail--entering {
+    animation: scenarioFadeIn 0.5s var(--ease-out) forwards;
+}
+
+@keyframes scenarioFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ─── Advantage card subtle shine on hover ─── */
+.advantage-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(173, 198, 255, 0.03),
+        transparent
+    );
+    transition: left 0.8s var(--ease-out);
+    pointer-events: none;
+}
+
+.advantage-card:hover::before {
+    left: 100%;
+}
+
+/* ─── Customization image crossfade ─── */
+.customize__img--fading {
+    opacity: 0.3;
+}
+
+/* ─── CTA button ripple effect ─── */
+.btn--primary::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(circle at var(--ripple-x, 50%) var(--ripple-y, 50%), 
+                rgba(255, 255, 255, 0.25), transparent 60%);
+    opacity: 0;
+    transition: opacity var(--duration-fast);
+    pointer-events: none;
+}
+
+.btn--primary:active::after {
+    opacity: 1;
+}
+
+/* ─── Toast animation ─── */
+@keyframes toastIn {
+    from {
+        transform: translateY(120%) scale(0.95);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes toastOut {
+    from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(120%) scale(0.95);
+        opacity: 0;
+    }
+}
+
+/* ─── Navigation scroll transition ─── */
+.nav {
+    transition: 
+        background-color var(--duration-normal) var(--ease-out),
+        padding var(--duration-normal) var(--ease-out),
+        backdrop-filter var(--duration-normal) var(--ease-out);
+}
+
+/* ─── Color swatch selection animation ─── */
+@keyframes swatchSelect {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.25);
+    }
+    100% {
+        transform: scale(1.15);
+    }
+}
+
+.color-swatch--active .color-swatch__circle {
+    animation: swatchSelect 0.4s var(--ease-out) forwards;
+}
+
+/* ─── Reduced motion ─── */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .hero__product-wrapper--float {
+        animation: none;
+    }
+
+    .hero__glow {
+        animation: none;
+    }
+
+    .hotspot__pulse {
+        animation: none;
+    }
+}

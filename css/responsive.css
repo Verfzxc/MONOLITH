@@ -1,0 +1,428 @@
+/* ══════════════════════════════════════════════════
+   MONOLITH — Responsive Stylesheet
+   Breakpoints: 1024px (tablet), 768px, 480px (mobile)
+   ══════════════════════════════════════════════════ */
+
+/* ─── Tablet (≤ 1024px) ─── */
+@media (max-width: 1024px) {
+    .hero__content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: var(--space-2xl);
+    }
+
+    .hero__text {
+        align-items: center;
+        order: 2;
+    }
+
+    .hero__product {
+        order: 1;
+    }
+
+    .hero__product-wrapper {
+        max-width: 380px;
+    }
+
+    .hero__description {
+        max-width: 520px;
+    }
+
+    .hero__actions {
+        justify-content: center;
+    }
+
+    .features__interactive {
+        grid-template-columns: 1fr;
+        gap: var(--space-2xl);
+    }
+
+    .features__backpack-wrapper {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .scenarios__content {
+        grid-template-columns: 1fr;
+        gap: var(--space-2xl);
+    }
+
+    .scenarios__visual {
+        order: 1;
+    }
+
+    .scenarios__info {
+        order: 2;
+    }
+
+    .scenarios__img {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .advantages__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .customize__content {
+        grid-template-columns: 1fr;
+        gap: var(--space-2xl);
+    }
+
+    .customize__preview {
+        order: 1;
+    }
+
+    .customize__options {
+        order: 2;
+        align-items: center;
+    }
+
+    .customize__colors {
+        justify-content: center;
+    }
+
+    .customize__specs {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .customize__img {
+        max-width: 380px;
+    }
+
+    /* 3D container gets more height on tablet */
+    .features__backpack-wrapper {
+        min-height: 420px;
+        max-width: 100%;
+    }
+
+    #backpack-3d-container {
+        min-height: 420px;
+    }
+
+    /* Footer — already centered, just reduce gap */
+    .footer__nav {
+        gap: var(--space-lg);
+    }
+}
+
+/* ─── Tablet portrait & large mobile (≤ 768px) ─── */
+@media (max-width: 768px) {
+    :root {
+        --space-5xl: 5rem;
+        --space-4xl: 4rem;
+    }
+
+    /* Navigation */
+    .nav__links {
+        display: none;
+    }
+
+    .nav__cta {
+        display: none;
+    }
+
+    .nav__burger {
+        display: flex;
+    }
+
+    /* Hero */
+    .hero__title {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .hero__product-wrapper {
+        max-width: 300px;
+    }
+
+    .hero__glow {
+        width: 300px;
+        height: 300px;
+        right: 0;
+    }
+
+    /* Features — 3D container */
+    .features__backpack-wrapper {
+        min-height: 360px;
+    }
+
+    #backpack-3d-container {
+        min-height: 360px;
+    }
+
+    .feature-card {
+        padding: var(--space-lg);
+    }
+
+    /* Scenarios */
+    .scenarios__tabs {
+        gap: var(--space-sm);
+    }
+
+    .scenarios__tab {
+        padding: 0.6rem 1rem;
+        font-size: 0.8rem;
+    }
+
+    .scenarios__tab-icon {
+        width: 16px;
+        height: 16px;
+    }
+
+    .scenario-detail__title {
+        font-size: 1.4rem;
+    }
+
+    /* Advantages */
+    .advantages__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    .advantage-card {
+        padding: var(--space-xl);
+    }
+
+    /* CTA */
+    .cta__price {
+        font-size: 2rem;
+    }
+
+    .cta__guarantees {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--space-md);
+    }
+
+    /* Toast */
+    .toast {
+        left: var(--space-md);
+        right: var(--space-md);
+        bottom: var(--space-md);
+    }
+}
+
+/* ─── Mobile (≤ 480px) ─── */
+@media (max-width: 480px) {
+    :root {
+        --space-5xl: 4rem;
+        --space-4xl: 3rem;
+        --space-3xl: 2.5rem;
+    }
+
+    body {
+        font-size: 15px;
+    }
+
+    .section-title {
+        font-size: clamp(1.6rem, 7vw, 2.2rem);
+    }
+
+    .section-label {
+        font-size: 0.65rem;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 100svh;
+    }
+
+    .hero__content {
+        padding: var(--space-4xl) var(--space-md);
+    }
+
+    .hero__title {
+        font-size: clamp(1.8rem, 9vw, 2.5rem);
+    }
+
+    .hero__label {
+        font-size: 0.65rem;
+    }
+
+    .hero__description {
+        font-size: 0.9rem;
+    }
+
+    .hero__actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero__actions .btn {
+        width: 100%;
+    }
+
+    .hero__product-wrapper {
+        max-width: 260px;
+    }
+
+    .hero__scroll-hint {
+        display: none;
+    }
+
+    /* Features */
+    .features {
+        padding: var(--space-4xl) 0;
+    }
+
+    .features__container {
+        padding: 0 var(--space-md);
+    }
+
+    /* Features 3D */
+    .features__backpack-wrapper {
+        min-height: 300px;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    #backpack-3d-container {
+        min-height: 300px;
+    }
+
+    .backpack-3d-hint {
+        font-size: 0.65rem;
+        padding: 5px 12px;
+    }
+
+    .hotspot {
+        width: 24px;
+        height: 24px;
+    }
+
+    .hotspot__dot {
+        width: 10px;
+        height: 10px;
+    }
+
+    .hotspot__pulse {
+        width: 24px;
+        height: 24px;
+    }
+
+    .feature-card {
+        padding: var(--space-md);
+    }
+
+    .feature-card__icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .feature-card__title {
+        font-size: 1rem;
+    }
+
+    /* Scenarios */
+    .scenarios {
+        padding: var(--space-4xl) 0;
+    }
+
+    .scenarios__container {
+        padding: 0 var(--space-md);
+    }
+
+    .scenarios__tabs {
+        flex-wrap: wrap;
+    }
+
+    .scenarios__tab span {
+        display: none;
+    }
+
+    .scenarios__tab {
+        padding: 0.75rem 1rem;
+    }
+
+    .scenarios__tab-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .scenarios__img {
+        max-width: 280px;
+    }
+
+    .scenario-detail__title {
+        font-size: 1.2rem;
+    }
+
+    .scenario-detail__text {
+        font-size: 0.9rem;
+    }
+
+    .scenario-detail__list li {
+        font-size: 0.85rem;
+    }
+
+    /* Advantages */
+    .advantages {
+        padding: var(--space-4xl) 0;
+    }
+
+    .advantages__container {
+        padding: 0 var(--space-md);
+    }
+
+    /* Customize */
+    .customize {
+        padding: var(--space-4xl) 0;
+    }
+
+    .customize__container {
+        padding: 0 var(--space-md);
+    }
+
+    .customize__img {
+        max-width: 280px;
+    }
+
+    .color-swatch__circle {
+        width: 40px;
+        height: 40px;
+    }
+
+    .color-swatch__name {
+        font-size: 0.6rem;
+    }
+
+    /* CTA */
+    .cta {
+        padding: var(--space-4xl) 0;
+    }
+
+    .cta__container {
+        padding: 0 var(--space-md);
+    }
+
+    .cta__title {
+        font-size: clamp(1.6rem, 7vw, 2rem);
+    }
+
+    .btn--lg {
+        padding: 0.9rem 2rem;
+        font-size: 0.9rem;
+    }
+
+    /* Footer mobile */
+    .footer__container {
+        padding: 0 var(--space-md);
+        gap: var(--space-lg);
+    }
+
+    .footer__nav {
+        gap: var(--space-md);
+    }
+
+    .footer__nav-link {
+        font-size: 0.80rem;
+    }
+}
+
+/* ─── Disable complex 3D rotation on touch devices ─── */
+@media (hover: none) and (pointer: coarse) {
+    .hero__product-wrapper {
+        transform: none !important;
+    }
+}
